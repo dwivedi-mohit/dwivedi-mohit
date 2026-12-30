@@ -1,13 +1,11 @@
 <div align="center">
 <img src="asset/poster-light.png" width="100%" alt="Mohit Dwivedi — Software Engineer, New Delhi" />
 <a href="https://www.mohitdwivedi.in"><img src="asset/nav-01.png" width="20%" alt="mohitdwivedi.in" /></a><a href="https://www.instagram.com/shippedbymohit"><img src="asset/nav-02.png" width="20%" alt="Instagram @shippedbymohit" /></a><a href="https://www.linkedin.com/in/dwivedi-mohit"><img src="asset/nav-03.png" width="20%" alt="LinkedIn" /></a><a href="mailto:dwivedimohit461@gmail.com"><img src="asset/nav-04.png" width="20%" alt="Gmail dwivedimohit461@gmail.com" /></a><a href="https://github.com/dwivedi-mohit"><img src="asset/nav-05.png" width="20%" alt="GitHub" /></a>
-<img src="asset/telemetry-light.png" width="100%" alt="Live GitHub metrics, contribution heatmap, and language specimen" />
-<img src="asset/work-header-light.png" width="100%" alt="Selected Work" />
+<img src="asset/middle-band.png" width="100%" alt="Live GitHub metrics, contribution heatmap, language specimen, and Selected Work" />
 <a href="https://github.com/dwivedi-mohit/hackerrank-all-questions"><img src="asset/work-01.png" width="50%" alt="hackerrank-all-questions" /></a><a href="https://github.com/dwivedi-mohit/stockandinventory"><img src="asset/work-02.png" width="50%" alt="stockandinventory" /></a>
 <a href="https://github.com/dwivedi-mohit/promtwars"><img src="asset/work-03.png" width="50%" alt="promtwars" /></a><a href="https://github.com/dwivedi-mohit/aws-script"><img src="asset/work-04.png" width="50%" alt="aws-script" /></a>
 <a href="https://github.com/dwivedi-mohit/zieork"><img src="asset/work-05.png" width="50%" alt="zieork" /></a><a href="https://github.com/dwivedi-mohit/zami-app-releases"><img src="asset/work-06.png" width="50%" alt="zami-app-releases" /></a>
-<img src="asset/arsenal-light.png" width="100%" alt="Toolkit — 30 original brand marks across Code, SAP ABAP, AI, 3D, Motion, and Reverse Engineering" />
-<img src="asset/activity-light.png" width="100%" alt="Recent push log from GitHub" />
+<img src="asset/bottom-band.png" width="100%" alt="Toolkit and Recent Push Log" />
 </div>
 
 <details>
